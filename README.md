@@ -62,7 +62,7 @@ connecting business requirements with analytical findings to support operational
 - Prioritized market expansion recommendations through financial feasibility analysis and competitive benchmarking, outlining investment decisions targeting a 21% improvement in projected investment efficiency.
 
 ## 🎓 Education & Certifications
-- **Master of Science in Management & Information Technology**, St. Francis College - **2025**
+- **Master of Science in Management**, St. Francis College - **2025**
 - **BBA in Finance and Marketing**, East West University - **2018**
 - Business Analysis & Process Management - **Coursera**
 - Business Analytics Specialization - **Coursera**
